@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Bay Kampot | Riverside Hostel, Boat Tours & Bamboo Café</title>
+    <meta name="description" content="Stay by the river in Kampot, Cambodia. The Bay Kampot offers riverside dorms, private tents, sunset boat tours, fishing trips, and a bamboo garden café.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        river: {
+                            950: '#0a1f1c',
+                            900: '#102e2a',
+                            800: '#18423c',
+                            700: '#215951',
+                        },
+                        bamboo: {
+                            100: '#f5efe6',
+                            200: '#e8dcc8',
+                            300: '#d4be98',
+                            400: '#c09e68',
+                            500: '#a68046',
+                        },
+                        sunset: {
+                            400: '#f59e0b',
+                            500: '#d97706',
+                            600: '#b45309',
+                        },
+                        sand: '#faf8f5'
+                    },
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-sand text-river-950 font-sans antialiased selection:bg-bamboo-300 selection:text-river-950">
+
+    <!-- Navigation -->
+    <header class="fixed w-full top-0 z-50 bg-river-950/90 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-bamboo-400/20 border border-bamboo-300/40 flex items-center justify-center text-bamboo-300 font-serif text-xl font-bold">
+                    B
+                </div>
+                <div>
+                    <span class="block font-serif text-2xl font-bold tracking-wide text-sand leading-none">THE BAY</span>
+                    <span class="block text-[10px] tracking-[0.25em] uppercase text-bamboo-300 mt-0.5">Kampot • Cambodia</span>
+                </div>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-bamboo-100">
+                <a href="#stay" class="hover:text-sunset-400 transition">Stay</a>
+                <a href="#boats" class="hover:text-sunset-400 transition">Boat & River</a>
+                <a href="#cafe" class="hover:text-sunset-400 transition">Bamboo Café</a>
+                <a href="#location" class="hover:text-sunset-400 transition">Location</a>
+            </nav>
+
+            <a href="#book" class="bg-sunset-500 hover:bg-sunset-400 text-river-950 font-semibold text-sm px-5 py-2.5 rounded-full transition shadow-lg shadow-sunset-500/20">
+                Book Now
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-[92vh] flex items-center pt-20 overflow-hidden bg-river-950">
+        <!-- Ambient Gradient Backdrop -->
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,_#215951_0%,_#102e2a_45%,_#0a1f1c_100%)] opacity-90"></div>
+        <div class="absolute inset-0 opacity-20" style="background-image: radial-gradient(#d4be98 1px, transparent 1px); background-size: 32px 32px;"></div>
+
+        <div class="relative max-w-6xl mx-auto px-4 sm:px-6 py-20 grid lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-7 space-y-6">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/5 border border-bamboo-300/30 text-bamboo-200 text-xs font-medium tracking-wider uppercase">
+                    <span class="w-2 h-2 rounded-full bg-sunset-400 animate-pulse"></span>
+                    Street 724 • Kampot Riverside
+                </div>
+                <h1 class="font-serif text-5xl sm:text-6xl lg:text-7xl font-bold text-sand leading-[1.08]">
+                    Where the River Meets <span class="italic text-bamboo-300">Golden Sunsets.</span>
+                </h1>
+                <p class="text-bamboo-100/85 text-lg sm:text-xl max-w-xl leading-relaxed">
+                    A laid-back bamboo hostel, garden café, and boat departure hub on the Kampot River. Wake up to mountain mist, fish the quiet waters, and cruise into the sunset.
+                </p>
+                <div class="flex flex-wrap gap-4 pt-2">
+                    <a href="#book" class="bg-sunset-500 hover:bg-sunset-400 text-river-950 font-bold px-7 py-4 rounded-full transition shadow-xl shadow-sunset-500/20">
+                        Reserve a Bed or Boat
+                    </a>
+                    <a href="#boats" class="bg-white/10 hover:bg-white/15 text-sand border border-white/15 font-medium px-7 py-4 rounded-full transition">
+                        Explore River Trips
+                    </a>
+                </div>
+            </div>
+
+            <!-- Feature Highlight Card -->
+            <div class="lg:col-span-5">
+                <div class="bg-river-900/80 backdrop-blur-md border border-bamboo-300/20 rounded-3xl p-7 sm:p-8 shadow-2xl space-y-6">
+                    <div class="flex items-center justify-between border-b border-white/10 pb-5">
+                        <div>
+                            <p class="text-xs uppercase tracking-widest text-bamboo-300">Daily Departure</p>
+                            <h2 class="font-serif text-2xl font-bold text-sand mt-1">Sunset & Fireflies Cruise</h2>
+                        </div>
+                        <span class="px-3 py-1 rounded-full bg-sunset-500/20 text-sunset-400 text-xs font-bold">4:30 PM</span>
+                    </div>
+                    <ul class="space-y-3.5 text-sm text-bamboo-100/90">
+                        <li class="flex items-start gap-3">
+                            <span class="text-sunset-400 font-bold">✓</span>
+                            <span>Wooden riverboat cruise with panoramic Bokor Mountain views</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-sunset-400 font-bold">✓</span>
+                            <span>Complimentary cold drink & chill lounge music onboard</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-sunset-400 font-bold">✓</span>
+                            <span>Dusk firefly spotting along the mangrove riverbanks</span>
+                        </li>
+                    </ul>
+                    <a href="#book" class="block w-full text-center bg-bamboo-300 hover:bg-bamboo-200 text-river-950 font-bold py-3.5 rounded-xl transition">
+                        Join Tonight's Boat
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stay Section -->
+    <section id="stay" class="py-24 px-4 sm:px-6 max-w-6xl mx-auto">
+        <div class="max-w-2xl mb-14">
+            <p class="text-xs font-bold uppercase tracking-[0.2em] text-bamboo-500">Accommodation</p>
+            <h2 class="font-serif text-4xl sm:text-5xl font-bold text-river-950 mt-2">Rest Easy in Bamboo Comfort</h2>
+            <p class="text-river-800/80 mt-3 text-lg">Thoughtfully outfitted spaces built for backpackers, river travelers, and slow mornings.</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+            <!-- Card 1 -->
+            <div class="bg-white rounded-3xl p-8 border border-bamboo-200/80 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                <div>
+                    <span class="inline-block px-3 py-1 rounded-full bg-bamboo-100 text-bamboo-500 text-xs font-bold uppercase tracking-wider">Social & Cozy</span>
+                    <h3 class="font-serif text-2xl font-bold text-river-950 mt-4">Riverside Dormitory</h3>
+                    <p class="text-river-800/75 text-sm mt-2 leading-relaxed">
+                        Spacious dorm beds equipped with full privacy curtains, personal storage baskets, crisp linens, and fresh towels.
+                    </p>
+                </div>
+                <div class="mt-8 pt-5 border-t border-bamboo-100 flex items-center justify-between">
+                    <span class="text-xs font-semibold text-river-700">Privacy Curtains • Free Wi-Fi</span>
+                    <a href="#book" class="text-sm font-bold text-sunset-600 hover:text-sunset-500">Book →</a>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="bg-white rounded-3xl p-8 border border-bamboo-200/80 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                <div>
+                    <span class="inline-block px-3 py-1 rounded-full bg-bamboo-100 text-bamboo-500 text-xs font-bold uppercase tracking-wider">Garden & River Air</span>
+                    <h3 class="font-serif text-2xl font-bold text-river-950 mt-4">Garden Camping Tents</h3>
+                    <p class="text-river-800/75 text-sm mt-2 leading-relaxed">
+                        Sleep under the Kampot stars in sturdy pitched tents with comfortable mattresses, pillows, and access to all hostel facilities.
+                    </p>
+                </div>
+                <div class="mt-8 pt-5 border-t border-bamboo-100 flex items-center justify-between">
+                    <span class="text-xs font-semibold text-river-700">Bedding Included • Garden Access</span>
+                    <a href="#book" class="text-sm font-bold text-sunset-600 hover:text-sunset-500">Book →</a>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="bg-river-900 text-sand rounded-3xl p-8 shadow-md flex flex-col justify-between">
+                <div>
+                    <span class="inline-block px-3 py-1 rounded-full bg-bamboo-400/20 text-bamboo-300 text-xs font-bold uppercase tracking-wider">Group & Private</span>
+                    <h3 class="font-serif text-2xl font-bold mt-4">Overnight Boat & Island Camp</h3>
+                    <p class="text-bamboo-100/80 text-sm mt-2 leading-relaxed">
+                        Combine a sunset cruise, night fishing session, and riverside camping gear for an unforgettable Kampot adventure.
+                    </p>
+                </div>
+                <div class="mt-8 pt-5 border-t border-white/10 flex items-center justify-between">
+                    <span class="text-xs font-semibold text-bamboo-300">Custom Group Packages</span>
+                    <a href="#book" class="text-sm font-bold text-sunset-400 hover:text-sunset-300">Inquire →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Boat & Activities Section -->
+    <section id="boats" class="py-24 bg-bamboo-100/70 border-y border-bamboo-200/70 px-4 sm:px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="max-w-2xl mb-14">
+                <p class="text-xs font-bold uppercase tracking-[0.2em] text-bamboo-500">On the Water</p>
+                <h2 class="font-serif text-4xl sm:text-5xl font-bold text-river-950 mt-2">Boats, Fishing & River Life</h2>
+                <p class="text-river-800/80 mt-3 text-lg">Step straight from our dock onto the Praek Tuek Chhu River.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-sand p-7 rounded-2xl border border-bamboo-200">
+                    <div class="text-2xl mb-3">🌅</div>
+                    <h3 class="font-serif text-2xl font-bold text-river-950">Sunset River Cruise</h3>
+                    <p class="text-sm text-river-800/80 mt-2 leading-relaxed">
+                        Glide past palm-lined banks as the sky turns amber behind Bokor Mountain, staying out until the fireflies appear.
+                    </p>
+                </div>
+
+                <div class="bg-sand p-7 rounded-2xl border border-bamboo-200">
+                    <div class="text-2xl mb-3">🎣</div>
+                    <h3 class="font-serif text-2xl font-bold text-river-950">River Fishing Trips</h3>
+                    <p class="text-sm text-river-800/80 mt-2 leading-relaxed">
+                        Borrow one of our fishing rods for a peaceful morning cast from the dock or join a guided local boat fishing outing.
+                    </p>
+                </div>
+
+                <div class="bg-sand p-7 rounded-2xl border border-bamboo-200">
+                    <div class="text-2xl mb-3">♟️</div>
+                    <h3 class="font-serif text-2xl font-bold text-river-950">Lounge Games & Chill</h3>
+                    <p class="text-sm text-river-800/80 mt-2 leading-relaxed">
+                        Challenge fellow travelers to chess or darts in the open-air common area between river swims and boat trips.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bamboo Café Section -->
+    <section id="cafe" class="py-24 px-4 sm:px-6 max-w-6xl mx-auto">
+        <div class="bg-river-950 rounded-[2.5rem] p-8 sm:p-14 text-sand grid lg:grid-cols-12 gap-10 items-center overflow-hidden relative">
+            <div class="lg:col-span-7 space-y-5">
+                <p class="text-xs font-bold uppercase tracking-[0.2em] text-bamboo-300">The Bay Bar & Café</p>
+                <h2 class="font-serif text-4xl sm:text-5xl font-bold leading-tight">
+                    Open-Air Bamboo Architecture & Lush Garden Vibes
+                </h2>
+                <p class="text-bamboo-100/80 text-base sm:text-lg leading-relaxed">
+                    Designed with warm handcrafted bamboo lighting, an open breeze layout, and a living tropical garden wall. Stop by for morning Kampot coffee, fresh juices, cold beers, and laid-back acoustic & lounge tunes.
+                </p>
+                <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 pt-4 border-t border-white/10 text-sm">
+                    <div>
+                        <span class="block text-bamboo-300 font-bold">Morning</span>
+                        <span class="text-bamboo-100/75">Fresh Coffee & Breakfast</span>
+                    </div>
+                    <div>
+                        <span class="block text-bamboo-300 font-bold">Afternoon</span>
+                        <span class="text-bamboo-100/75">Cold Drinks & River Breeze</span>
+                    </div>
+                    <div>
+                        <span class="block text-bamboo-300 font-bold">Evening</span>
+                        <span class="text-bamboo-100/75">Sunset Cocktails & Music</span>
+                    </div>
+                </div>
+            </div>
+            <div class="lg:col-span-5 bg-river-900/90 border border-bamboo-300/20 rounded-3xl p-7 space-y-4">
+                <h3 class="font-serif text-2xl font-bold text-bamboo-300">House Favorites</h3>
+                <ul class="space-y-3 text-sm divide-y divide-white/10">
+                    <li class="pt-2 flex justify-between">
+                        <span>Kampot Pepper Iced Latte</span>
+                        <span class="text-bamboo-300 font-semibold">Café</span>
+                    </li>
+                    <li class="pt-3 flex justify-between">
+                        <span>Fresh Passionfruit & Mint Cooler</span>
+                        <span class="text-bamboo-300 font-semibold">Refreshment</span>
+                    </li>
+                    <li class="pt-3 flex justify-between">
+                        <span>Sunset River Gin & Tonic</span>
+                        <span class="text-bamboo-300 font-semibold">Bar</span>
+                    </li>
+                    <li class="pt-3 flex justify-between">
+                        <span>Khmer Fried Rice & Local Plates</span>
+                        <span class="text-bamboo-300 font-semibold">Kitchen</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking & Contact Section -->
+    <section id="book" class="py-24 px-4 sm:px-6 max-w-4xl mx-auto">
+        <div class="bg-white rounded-3xl p-8 sm:p-12 border border-bamboo-200 shadow-xl">
+            <div class="text-center max-w-xl mx-auto mb-10">
+                <p class="text-xs font-bold uppercase tracking-[0.2em] text-bamboo-500">Direct Reservation</p>
+                <h2 class="font-serif text-4xl font-bold text-river-950 mt-2">Book Your Stay or Boat</h2>
+                <p class="text-river-800/75 text-sm mt-2">
+                    Send us your dates and group size below—we reply directly via WhatsApp or Telegram.
+                </p>
+            </div>
+
+            <form id="bookingForm" class="space-y-5">
+                <div class="grid sm:grid-cols-2 gap-5">
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-river-900 mb-2">Your Name</label>
+                        <input type="text" id="guestName" required placeholder="Alex" class="w-full px-4 py-3 rounded-xl bg-sand border border-bamboo-200 focus:outline-none focus:border-river-700">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-river-900 mb-2">Experience</label>
+                        <select id="experienceType" class="w-full px-4 py-3 rounded-xl bg-sand border border-bamboo-200 focus:outline-none focus:border-river-700">
+                            <option value="Riverside Dorm Bed">Riverside Dorm Bed</option>
+                            <option value="Garden Camping Tent">Garden Camping Tent</option>
+                            <option value="Sunset & Fireflies Boat Cruise">Sunset & Fireflies Boat Cruise</option>
+                            <option value="Fishing Trip / Private Boat">Fishing Trip / Private Boat</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="grid sm:grid-cols-2 gap-5">
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-river-900 mb-2">Preferred Date</label>
+                        <input type="date" id="bookingDate" required class="w-full px-4 py-3 rounded-xl bg-sand border border-bamboo-200 focus:outline-none focus:border-river-700">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-river-900 mb-2">Number of Guests</label>
+                        <input type="number" id="guestCount" min="1" max="30" value="2" required class="w-full px-4 py-3 rounded-xl bg-sand border border-bamboo-200 focus:outline-none focus:border-river-700">
+                    </div>
+                </div>
+
+                <div class="pt-2 flex flex-col sm:flex-row gap-4">
+                    <button type="submit" class="flex-1 bg-river-900 hover:bg-river-800 text-sand font-bold py-4 px-6 rounded-xl transition cursor-pointer">
+                        Send via WhatsApp
+                    </button>
+                    <a href="https://t.me/thebaykampot" target="_blank" rel="noopener" class="flex-1 text-center bg-bamboo-200 hover:bg-bamboo-300 text-river-950 font-bold py-4 px-6 rounded-xl transition">
+                        Message on Telegram
+                    </a>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Location & Footer -->
+    <footer id="location" class="bg-river-950 text-bamboo-200 py-16 px-4 sm:px-6 border-t border-white/10">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-10">
+            <div>
+                <span class="font-serif text-2xl font-bold text-sand">THE BAY KAMPOT</span>
+                <p class="text-sm text-bamboo-200/75 mt-3 leading-relaxed">
+                    Riverside Hostel, Bamboo Garden Café & Boat Trips in Kampot, Cambodia.
+                </p>
+            </div>
+            <div>
+                <h4 class="text-xs font-bold uppercase tracking-widest text-bamboo-300 mb-3">Find Us</h4>
+                <p class="text-sm text-bamboo-200/80">Street 724, Kampot, Cambodia</p>
+                <a href="https://maps.google.com/?q=The+Bay+Kampot+Street+724" target="_blank" rel="noopener" class="inline-block mt-2 text-sm text-sunset-400 hover:underline">
+                    Open in Google Maps →
+                </a>
+            </div>
+            <div>
+                <h4 class="text-xs font-bold uppercase tracking-widest text-bamboo-300 mb-3">Connect</h4>
+                <p class="text-sm text-bamboo-200/80">Domain: thebaykampot.com</p>
+                <p class="text-sm text-bamboo-200/60 mt-1">Open Daily • 7:00 AM – 11:00 PM</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('bookingForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('guestName').value.trim();
+            const exp = document.getElementById('experienceType').value;
+            const date = document.getElementById('bookingDate').value;
+            const guests = document.getElementById('guestCount').value;
+
+            // Replace 85512345678 with The Bay Kampot's real WhatsApp phone number (without +)
+            const phone = '85512345678';
+            const text = `Hello The Bay Kampot! I'd like to book:
+• Name: ${name}
+• Experience: ${exp}
+• Date: ${date}
+• Guests: ${guests}`;
+            window.open(`https://wa.me/${phone}?text=${encodeURIComponent(text)}`, '_blank');
+        });
+    </script>
+</body>
+</html>
